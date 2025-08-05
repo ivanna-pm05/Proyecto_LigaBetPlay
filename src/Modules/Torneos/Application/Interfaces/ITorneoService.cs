@@ -4,8 +4,7 @@ using System.Linq;
 using System.Threading.Tasks;
 using LigaBetPlay.src.Modules.Torneos.Domain.Entities;
 
-namespace LigaBetPlay.src.Modules.Torneos.Application.Interfaces
-{
+namespace LigaBetPlay.src.Modules.Torneos.Application.Interfaces;
     public interface ITorneoService
     {
         Task RegistrarTorneoConTareaAsync(string nombre, string type, string country, DateTime fechainicio, DateTime fechafin);
@@ -14,4 +13,3 @@ namespace LigaBetPlay.src.Modules.Torneos.Application.Interfaces
         Task<Torneo?> ObtenerTorneoPorIdAsync(int id);
         Task<IEnumerable<Torneo>> ConsultarTorneoAsync();
     }
-}

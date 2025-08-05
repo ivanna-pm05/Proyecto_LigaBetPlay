@@ -10,9 +10,9 @@ namespace LigaBetPlay.src.Modules.Torneos.Application.Interfaces
     {
         Task<Torneo?> GetByIdAsync(int id);
         Task<IEnumerable<Torneo>> GetAllAsync();
-        void Add(Torneo entity);
-        void Remove(Torneo entity);
-        void Update(Torneo entity);
+        void Add(Torneo torneo);
+        void Remove(Torneo torneo);
+        void Update(Torneo torneo);
         Task SaveAsync(); 
     }
 }
